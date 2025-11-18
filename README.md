@@ -2,7 +2,7 @@
 
 A Go-based proof-of-concept client that demonstrates the complete OAuth 2.1 authorization flow with Dynamic Client Registration (DCR) for accessing an MCP registry API.
 
-> Note: This entire repo was generated with Claude Code.
+> Note: This entire repo was generated with Claude Code. The code has not been thoroughly reviewed for security. Do not use in production environments. Use with a locally running server only.
 
 ## Features
 
